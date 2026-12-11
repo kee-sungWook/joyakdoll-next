@@ -41,9 +41,9 @@ yarn-error.log*
 next-env.d.ts
 
 # project-local
-.vscode/
 .docs/
 .agents/
+.claude/
 .cache/
 .env
 .env.*
