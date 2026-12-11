@@ -14,6 +14,9 @@ export function NavLinks() {
             <Link className={`link ${pathname === "/about" ? "active" : ""}`} href="/about">
                 About
             </Link>
+            <Link className={`link ${pathname === "/dashboard" ? "active" : ""}`} href="/dashboard">
+                Dashboard
+            </Link>
         </nav>
     );
 }
